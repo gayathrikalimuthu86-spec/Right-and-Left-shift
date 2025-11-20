@@ -1,0 +1,45 @@
+1.Shift Left Testing  
+ ==>Testing Early in the Development Cycle
+
+- Focus: Preventing bugs by testing from the beginning (requirements/design stage).  
+- Goal: Catch issues early and reduce cost of fixing bugs.  
+- Approach: Unit testing, static code analysis, early test automation.  
+- Benefits: Faster feedback, fewer defects in later stages.
+
+Example:  
+Writing test cases before or during development using Test-Driven Development (TDD).
+
+Shift Right Testing  
+==>Testing Later, in Production or Post-Deployment
+
+- Focus: Observing real user behavior and system performance.  
+- Goal: Ensure stability, reliability, and user satisfaction in live environments.  
+- Approach: Monitoring, A/B testing, chaos testing, user feedback.  
+- Benefits: Helps identify issues that only appear in real-world usage.
+
+Example:  
+Testing how a website performs under real traffic after deployment.
+
+2.Continuos Testing:
+    Continuous Testing is a software testing practice in which tests are executed automatically and continuously throughout the entire software development 
+lifecycle—starting from code commit to deployment and beyond.
+
+    It is a key part of DevOps and CI/CD pipelines, ensuring that software quality is validated early, frequently, and consistently.
+
+Advantage:
+Improve Quality Early
+     Bugs are cheaper to fix when found early.Improve Quality Early
+Faster Release Cycles:
+     Automation enables quicker iterations and deployments.
+Reduced Risk
+     Continuous checks ensure every release meets quality and security standards.
+ Better Collaboration
+     QA, Dev, and Ops share responsibility for quality.
+
+
+
+
+
+
+
+
